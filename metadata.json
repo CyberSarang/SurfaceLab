@@ -1,0 +1,6 @@
+{
+  "name": "SurfaceLab — Maxima & Minima Finder",
+  "description": "Interactive first-year engineering mathematics explorer for finding and visualizing maxima, minima, and saddle points of two-variable functions z = f(x, y).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
